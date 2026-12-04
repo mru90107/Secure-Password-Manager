@@ -1,0 +1,8 @@
+data/
+*.tmp
+*.backup
+*.class
+.settings/
+bin/
+.classpath
+.project
